@@ -3,6 +3,7 @@
 #include <sstream>
 #include <regex>
 #include <chrono>
+#include <iomanip>
 
 ILIAS_SQL_NS_BEGIN
 auto SqlDate::toLocalString() const -> std::string {

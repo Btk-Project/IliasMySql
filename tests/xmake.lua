@@ -1,4 +1,10 @@
 add_requires("gtest", "cpptrace")
+add_requireconfs("cpptrace.libdwarf", {
+        override = true,
+        version = "2.3.2",
+        system = false,
+        configs = {shared = false}
+    })
 
 if is_host("linux") then
     add_cxflags("-ftemplate-backtrace-limit=0") -- 0 表示不限制深度
